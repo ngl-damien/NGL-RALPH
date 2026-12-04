@@ -12,8 +12,9 @@ Version 0.1.0 foundation:
 - `ralph.assess_evidence` — distinguishes sourced direct/corroborated evidence from inference and assertion.
 - `ralph.prioritize` — deterministic decision-support ranking from explicit inputs.
 - Unit tests for evidence handling and prioritization.
+- GitHub Actions CI runs `npm ci` and `npm run check` on Node.js 24.
 
-Not implemented yet: repository adapters, workspace inspection, durable checkpoints, execution/dispatch, multi-agent coordination, HTTP transport, and hosted CI. Tool presence is not proof of those capabilities.
+Not implemented yet: repository adapters, workspace inspection, durable checkpoints, execution/dispatch, multi-agent coordination, and HTTP transport. Tool presence is not proof of those capabilities.
 
 ## Requirements
 
